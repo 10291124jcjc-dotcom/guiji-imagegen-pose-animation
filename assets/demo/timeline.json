@@ -1,0 +1,456 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "expect_frames": 390,
+  "audio": "audio.wav",
+  "background": "#fefefe",
+  "sheets": {
+    "1": {
+      "path": "poses/01-snack.png",
+      "x_edges": [
+        0,
+        510,
+        988,
+        1536
+      ],
+      "y_edges": [
+        0,
+        512,
+        1024
+      ],
+      "scale": 0.97
+    },
+    "2": {
+      "path": "poses/02-chase.png",
+      "x_edges": [
+        0,
+        512,
+        1024,
+        1536
+      ],
+      "y_edges": [
+        0,
+        512,
+        1024
+      ],
+      "scale": 1.24
+    },
+    "3": {
+      "path": "poses/03-offer.png",
+      "x_edges": [
+        0,
+        512,
+        1024,
+        1536
+      ],
+      "y_edges": [
+        0,
+        512,
+        1024
+      ],
+      "scale": 1.26
+    },
+    "4": {
+      "path": "poses/04-share.png",
+      "x_edges": [
+        0,
+        512,
+        1024,
+        1536
+      ],
+      "y_edges": [
+        0,
+        512,
+        1024
+      ],
+      "scale": 1.39
+    },
+    "5": {
+      "path": "poses/05-ending.png",
+      "x_edges": [
+        0,
+        512,
+        1024,
+        1536
+      ],
+      "y_edges": [
+        0,
+        512,
+        1024
+      ],
+      "scale": 1.27
+    }
+  },
+  "frames": [
+    {
+      "sheet": "1",
+      "cell": 0,
+      "hold": 10,
+      "offset": [
+        -75,
+        13
+      ]
+    },
+    {
+      "sheet": "1",
+      "cell": 1,
+      "hold": 13,
+      "offset": [
+        -50,
+        14
+      ]
+    },
+    {
+      "sheet": "1",
+      "cell": 2,
+      "hold": 8,
+      "offset": [
+        -21,
+        14
+      ]
+    },
+    {
+      "sheet": "1",
+      "cell": 3,
+      "hold": 8,
+      "offset": [
+        -68,
+        37
+      ]
+    },
+    {
+      "sheet": "1",
+      "cell": 0,
+      "hold": 7,
+      "offset": [
+        -75,
+        13
+      ]
+    },
+    {
+      "sheet": "1",
+      "cell": 1,
+      "hold": 7,
+      "offset": [
+        -50,
+        14
+      ]
+    },
+    {
+      "sheet": "1",
+      "cell": 2,
+      "hold": 7,
+      "offset": [
+        -21,
+        14
+      ]
+    },
+    {
+      "sheet": "1",
+      "cell": 3,
+      "hold": 11,
+      "offset": [
+        -68,
+        37
+      ]
+    },
+    {
+      "sheet": "1",
+      "cell": 0,
+      "hold": 16,
+      "offset": [
+        -75,
+        13
+      ]
+    },
+    {
+      "sheet": "1",
+      "cell": 4,
+      "hold": 11,
+      "offset": [
+        -25,
+        37
+      ]
+    },
+    {
+      "sheet": "1",
+      "cell": 5,
+      "hold": 19,
+      "offset": [
+        46,
+        35
+      ]
+    },
+    {
+      "sheet": "2",
+      "cell": 0,
+      "hold": 5,
+      "offset": [
+        97,
+        30
+      ]
+    },
+    {
+      "sheet": "2",
+      "cell": 0,
+      "hold": 5,
+      "offset": [
+        84,
+        30
+      ]
+    },
+    {
+      "sheet": "2",
+      "cell": 1,
+      "hold": 5,
+      "offset": [
+        164,
+        26
+      ]
+    },
+    {
+      "sheet": "2",
+      "cell": 2,
+      "hold": 5,
+      "offset": [
+        152,
+        33
+      ]
+    },
+    {
+      "sheet": "2",
+      "cell": 1,
+      "hold": 5,
+      "offset": [
+        127,
+        26
+      ]
+    },
+    {
+      "sheet": "2",
+      "cell": 2,
+      "hold": 6,
+      "offset": [
+        114,
+        33
+      ]
+    },
+    {
+      "sheet": "2",
+      "cell": 1,
+      "hold": 5,
+      "offset": [
+        91,
+        26
+      ]
+    },
+    {
+      "sheet": "2",
+      "cell": 2,
+      "hold": 5,
+      "offset": [
+        77,
+        33
+      ]
+    },
+    {
+      "sheet": "2",
+      "cell": 3,
+      "hold": 5,
+      "offset": [
+        6,
+        26
+      ]
+    },
+    {
+      "sheet": "2",
+      "cell": 3,
+      "hold": 3,
+      "offset": [
+        -9,
+        26
+      ]
+    },
+    {
+      "sheet": "2",
+      "cell": 4,
+      "hold": 4,
+      "offset": [
+        1,
+        40
+      ]
+    },
+    {
+      "sheet": "2",
+      "cell": 5,
+      "hold": 4,
+      "offset": [
+        -14,
+        36
+      ]
+    },
+    {
+      "sheet": "3",
+      "cell": 0,
+      "hold": 11,
+      "offset": [
+        3,
+        14
+      ]
+    },
+    {
+      "sheet": "3",
+      "cell": 1,
+      "hold": 7,
+      "offset": [
+        10,
+        14
+      ]
+    },
+    {
+      "sheet": "3",
+      "cell": 2,
+      "hold": 4,
+      "offset": [
+        13,
+        14
+      ]
+    },
+    {
+      "sheet": "3",
+      "cell": 3,
+      "hold": 16,
+      "offset": [
+        13,
+        14
+      ]
+    },
+    {
+      "sheet": "3",
+      "cell": 4,
+      "hold": 9,
+      "offset": [
+        12,
+        14
+      ]
+    },
+    {
+      "sheet": "3",
+      "cell": 5,
+      "hold": 11,
+      "offset": [
+        13,
+        14
+      ]
+    },
+    {
+      "sheet": "4",
+      "cell": 0,
+      "hold": 9,
+      "offset": [
+        -4,
+        5
+      ]
+    },
+    {
+      "sheet": "4",
+      "cell": 1,
+      "hold": 7,
+      "offset": [
+        -1,
+        5
+      ]
+    },
+    {
+      "sheet": "4",
+      "cell": 2,
+      "hold": 7,
+      "offset": [
+        -4,
+        6
+      ]
+    },
+    {
+      "sheet": "4",
+      "cell": 3,
+      "hold": 12,
+      "offset": [
+        -7,
+        8
+      ]
+    },
+    {
+      "sheet": "4",
+      "cell": 4,
+      "hold": 13,
+      "offset": [
+        -4,
+        8
+      ]
+    },
+    {
+      "sheet": "4",
+      "cell": 5,
+      "hold": 9,
+      "offset": [
+        -8,
+        8
+      ]
+    },
+    {
+      "sheet": "5",
+      "cell": 0,
+      "hold": 17,
+      "offset": [
+        -13,
+        24
+      ]
+    },
+    {
+      "sheet": "5",
+      "cell": 1,
+      "hold": 9,
+      "offset": [
+        1,
+        24
+      ]
+    },
+    {
+      "sheet": "5",
+      "cell": 2,
+      "hold": 10,
+      "offset": [
+        14,
+        24
+      ]
+    },
+    {
+      "sheet": "5",
+      "cell": 3,
+      "hold": 13,
+      "offset": [
+        -8,
+        24
+      ]
+    },
+    {
+      "sheet": "5",
+      "cell": 4,
+      "hold": 18,
+      "offset": [
+        -4,
+        23
+      ]
+    },
+    {
+      "sheet": "5",
+      "cell": 5,
+      "hold": 34,
+      "offset": [
+        8,
+        22
+      ]
+    }
+  ]
+}
