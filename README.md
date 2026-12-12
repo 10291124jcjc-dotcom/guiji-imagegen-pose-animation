@@ -2,6 +2,10 @@
 
 ### 成片演示｜《半夜偷吃被发现》
 
+
+https://github.com/user-attachments/assets/350c743b-a417-47a5-95c4-e8b3fc8d3ca4
+
+
 [观看或下载 13 秒样片](assets/demo/demo.mp4)
 
 用 ImageGen 画出固定角色的关键姿势，再用 Python 和 FFmpeg 裁格、定时换图、加声音。适合表情包小剧场，以及靠几个动作和表情就能讲清故事的二维短片。
